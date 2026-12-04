@@ -1,0 +1,12 @@
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<title>POS - About</title> 
+<style>body{font-family:Arial,sans-serif;max-width:800px;margin:30px auto;padding:0 16px;line-height:1.5}nav{margin-bottom:20px;padding-bottom:10px;border-bottom:1px solid #ccc}nav a{margin-right:14px;text-decoration:none;color:#1d4ed8}nav a:hover{text-decoration:underline}</style> 
+</head> 
+<body> 
+<nav><a href="/">Home</a><a href="/about">About</a><a href="/customers">Customers</a><a href="/users">Users</a></nav> 
+<h1>About This POS System</h1> 
+<p>Built with Laravel routes, controllers, and Blade views.</p> 
+</body> 
+</html> 
