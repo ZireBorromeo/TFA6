@@ -1,4 +1,4 @@
-# TFA5 - Laravel POS Foundations 
+# TFA6 - Laravel POS Foundations 
  
 A four-page Laravel Point-of-Sale (POS) starter application built with routes, controllers, Blade views, and static PHP array data sources. 
  
